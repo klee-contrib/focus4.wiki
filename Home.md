@@ -1,1 +1,1 @@
-Welcome to the focus4 wiki!
+N'hésitez pas à contribuer au wiki si vous avez des astuces/tuto/compléments de doc à ajouter !
